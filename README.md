@@ -29,15 +29,14 @@ HelloJava/
 - JDK：Eclipse Temurin 21.0.13.1 LTS
 - Maven：3.9.9（IntelliJ IDEA 自带）
 
-## 上传到 GitHub
+## 在线仓库
 
-先在 GitHub 上新建一个空的 `HelloJava` 仓库，然后在本目录执行：
+本项目已托管到 GitHub：[PengPengShuai/HelloJava](https://github.com/PengPengShuai/HelloJava)。
+
+后续修改可以直接提交并推送：
 
 ```powershell
-git config --global user.name "你的名字"
-git config --global user.email "你的GitHub邮箱"
 git add .
-git commit -m "Initial commit"
-git remote add origin https://github.com/<你的用户名>/HelloJava.git
-git push -u origin main
+git commit -m "描述本次修改"
+git push
 ```
