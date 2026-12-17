@@ -8,12 +8,21 @@
     <artifactId>hello-java</artifactId>
     <version>1.0-SNAPSHOT</version>
     <name>HelloJava</name>
-    <description>A minimal Java 21 Maven starter project.</description>
+    <description>A Java 21 Swing Tank Battle game with a small starter example.</description>
 
     <properties>
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>5.11.4</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
 
     <build>
         <plugins>
@@ -34,7 +43,7 @@
                 <configuration>
                     <archive>
                         <manifest>
-                            <mainClass>com.example.Main</mainClass>
+                            <mainClass>com.example.tank.TankGame</mainClass>
                         </manifest>
                     </archive>
                 </configuration>

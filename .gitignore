@@ -9,3 +9,7 @@ target/
 .DS_Store
 Thumbs.db
 *.swp
+
+# Logs created by some input-method and JVM components
+debug.log
+hs_err_pid*.log
